@@ -1,0 +1,7 @@
+- Always create files right away when implementing tasks. Do not paste full implementations into task docs.
+- In task files, only include:
+  - A brief “Summary of work” describing what changed.
+  - A “Comments” section listing key files touched and any notes/links.
+- Use backticks for paths and symbols (e.g., `backend/app/main.py`).
+- Keep messages concise; format only relevant code/commands with proper fences.
+- Preserve existing indentation and formatting styles when editing files.
